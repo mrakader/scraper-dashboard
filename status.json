@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:46:02Z",
+  "generated_at": "2026-12-03T12:51:52Z",
   "pat_configured": false,
   "repos": [
     {
@@ -37,10 +37,10 @@
       "error": null,
       "max_age_hours": 36,
       "status": "completed",
-      "conclusion": "success",
-      "run_started_at": "2026-12-02T15:13:42Z",
-      "updated_at": "2026-12-02T15:14:02Z",
-      "run_url": "https://github.com/mrakader/bash-mens-scraper/actions/runs/46911996557",
+      "conclusion": "failure",
+      "run_started_at": "2026-12-03T10:15:10Z",
+      "updated_at": "2026-12-03T10:28:52Z",
+      "run_url": "https://github.com/mrakader/bash-mens-scraper/actions/runs/47084168564",
       "commit_message": "daily scrape 2026-12-02",
       "commit_date": "2026-12-02T10:36:06Z"
     },
