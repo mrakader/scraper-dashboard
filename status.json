@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:39:36Z",
+  "generated_at": "2026-12-08T06:45:03Z",
   "pat_configured": false,
   "repos": [
     {
@@ -76,7 +76,7 @@
       "repo": "fashion-fusion-scraper",
       "last_success": "none",
       "monitored": false,
-      "error": "API rate limit exceeded for 3.42.157.124. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)",
+      "error": "Not Found",
       "max_age_hours": 36,
       "status": null,
       "conclusion": null,
